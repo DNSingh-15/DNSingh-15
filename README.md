@@ -11,7 +11,7 @@ Senior Application Developer @IBM | GenAI | LLM | Multi-Agent AI | MCP | Cloud |
 <p align="center">
 <a href="https://www.linkedin.com/in/dnsingh123/">LinkedIn</a>
 &nbsp; • &nbsp;
-<a href="https://dnsingh.netlify.app/">Portfolio</a>
+<a href="https://dnsingh.vercel.app/">Portfolio</a>
 &nbsp; • &nbsp;
 <a href="https://leetcode.com/u/dnsingh/">LeetCode</a>
 &nbsp; • &nbsp;
